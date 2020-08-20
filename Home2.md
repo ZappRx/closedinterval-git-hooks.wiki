@@ -1,1 +1,0 @@
-# WIKI takeover POC by Mohammad Owais
